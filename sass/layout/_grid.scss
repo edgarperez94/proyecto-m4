@@ -1,0 +1,19 @@
+.container {
+  width: min(960px, 92%);
+  margin: auto;
+}
+
+.stack {
+  display: grid;
+  gap: 20px;
+  padding: 24px 0;
+}
+
+.grid-2 {
+  display: grid;
+  gap: 12px;
+
+  @media (min-width: 720px) {
+    grid-template-columns: 1fr 1fr;
+  }
+}

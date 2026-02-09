@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> App Integrada</title>
+
+  <!-- CSS compilado desde Sass -->
+  <link rel="stylesheet" href="./css/main.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="title">Cuentas Digitales</h1>
+      <p class="subtitle">Tus Calculos en un Solo Lugar</p>
+    </div>
+  </header>
+
+  <main class="container stack">
+
+    <!-- CALCULADORA -->
+    <section class="card">
+      <h2 class="card__title">Calculadora</h2>
+
+      <div class="grid-2">
+        <label class="field">
+          <span class="field__label">Ingresa tu cuenta</span>
+          <input id="numA" class="field__input" type="number" placeholder="Ej: 10" />
+        </label>
+
+        <label class="field">
+          <span class="field__label">Ingresa tu cuenta</span>
+          <input id="numB" class="field__input" type="number" placeholder="Ej: 5" />
+        </label>
+      </div>
+
+      <div class="grid-2">
+        <button id="btnSumar" class="btn">Sumar</button>
+        <button id="btnRestar" class="btn">Restar</button>
+        <button id="btnMulti" class="btn">Multiplicar</button>
+        <button id="btnDiv" class="btn">Dividir</button>
+      </div>
+
+      <p class="result" id="resultadoCalc">Resultado: —</p>
+    </section>
+
+    <!-- ITEMS -->
+    <section class="card">
+      <h2 class="card__title">Productos</h2>
+
+      <div class="grid-2">
+        <label class="field">
+          <span class="field__label">Nombre</span>
+          <input id="itemNombre" class="field__input" type="text" placeholder="Ej: Pan" />
+        </label>
+
+        <label class="field">
+          <span class="field__label">Precio</span>
+          <input id="itemPrecio" class="field__input" type="number" placeholder="Ej: 1200" />
+        </label>
+      </div>
+
+      <button id="btnAgregarItem" class="btn btn--primary">Agregar productos</button>
+
+      <h3 class="section-title">Lista</h3>
+      <ul id="listaItems" class="list"></ul>
+
+      <h3 class="section-title">Filtrar por precio</h3>
+      <div class="grid-2">
+        <label class="field">
+          <span class="field__label">Máximo</span>
+          <input id="filtroMax" class="field__input" type="number" placeholder="Ej: 1000" />
+        </label>
+        <button id="btnFiltrar" class="btn">Filtrar</button>
+      </div>
+
+      <ul id="listaFiltrados" class="list list--muted"></ul>
+    </section>
+
+    <!-- HISTORIAL -->
+    <section class="card">
+      <h2 class="card__title">Historial</h2>
+      <button id="btnVerHistorial" class="btn">Actualizar historial</button>
+      <ul id="listaHistorial" class="list"></ul>
+    </section>
+
+  </main>
+
+  <!-- JS  -->
+  <script src="/js/app-ui.js" defer></script>
+
+
+</body>
+</html>
